@@ -1,0 +1,11 @@
+32e0c6de647b706bf4cf58f95b136853 *DESCRIPTION
+575b77c355bb17ed6262bcc8538eec6b *NAMESPACE
+5994f4b2b715a7c917cdc3efc6759e98 *R/alfa.knnimp.R
+bdcd756b277425a90a9ee6d09580bbc2 *R/alfaknnimp.tune.R
+b4d73ea6c545e2bdd3f96b2f584c90bd *R/cv.knnimp.R
+7acf16268376056e74d7bb010794646f *R/knnimp.R
+f198550b3e97a7c94ef7a3921300999e *man/CompositionalNAimp-package.Rd
+3734fb2ada3d2bd46d7a29a8a5b93d1d *man/alfa.knnimp.Rd
+ddd5c0a57dd789acb11df5ed5f002bfd *man/alfaknnimp.tune.Rd
+24bc5e31dfdbf50ea2e09c10c1765250 *man/cv.knnimp.Rd
+1347cb4d4cef75a9a7259f17b29620ac *man/knnimp.Rd
