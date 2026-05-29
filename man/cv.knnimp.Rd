@@ -54,6 +54,7 @@ The runtime of the cross-validation procedure.
 Tsagris M., Alenazi A. and Stewart C. (2026). A Jensen--Shannon divergence based k--NN algorithm
 for missing value imputation in compositional data.
 Journal of Applied Statistics (Accepted for publication).
+https://arxiv.org/pdf/2605.29702
 }
 
 \author{
@@ -74,6 +75,6 @@ xam <- matrix(nrow = 10, ncol =  3)
 nu <- sample(100, 10)
 for ( vim in 1:10)  xam[vim, ] <- sample(1:7, 3)
 for ( vim in 1:10)  x[ nu[vim], xam[vim, ] ] <- NA
-mod <- cv.knnimp(x, k = 2:10)
+mod <- cv.knnimp(x, k = 2:5, R = 30)
 }
 

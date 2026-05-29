@@ -41,6 +41,7 @@ These correspond to each value of k.
 Tsagris M., Alenazi A. and Stewart C. (2026). A Jensen--Shannon divergence based k--NN algorithm
 for missing value imputation in compositional data.
 Journal of Applied Statistics (Accepted for publication).
+https://arxiv.org/pdf/2605.29702
 }
 
 \author{

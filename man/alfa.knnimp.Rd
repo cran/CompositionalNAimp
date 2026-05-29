@@ -54,6 +54,7 @@ the initial compositional data and the imputed missing values.
 Tsagris M., Alenazi A. and Stewart C. (2026). A Jensen--Shannon divergence based k--NN algorithm
 for missing value imputation in compositional data.
 Journal of Applied Statistics (Accepted for publication).
+https://arxiv.org/pdf/2605.29702
 
 Tsagris M.T., Preston S. and Wood A.T.A. (2011). A data-based power transformation for compositional data.
 In Proceedings of the 4th Compositional Data Analysis Workshop, Girona, Spain.

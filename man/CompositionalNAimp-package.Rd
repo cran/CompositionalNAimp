@@ -11,8 +11,8 @@ Functions to perform missing value imputation with compositional data using the 
 \tabular{lll}{
 Package: \tab CompositionalNAimp
 Type: \tab Package\cr
-Version: \tab 1.0\cr
-Date: \tab 2026-03-26\cr
+Version: \tab 1.1\cr
+Date: \tab 2026-05-29\cr
 License: \tab GPL-2\cr
 }
 }
@@ -28,6 +28,7 @@ Michail Tsagris \email{mtsagris@uoc.gr}.
 Tsagris M., Alenazi A. and Stewart C. (2026). A Jensen--Shannon divergence based k--NN algorithm
 for missing value imputation in compositional data.
 Journal of Applied Statistics (Accepted for publication).
+https://arxiv.org/pdf/2605.29702
 }
 
 
